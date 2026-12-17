@@ -1,0 +1,30 @@
+# Netlify settings for LS Store
+[build]
+  command = "npm install --prefix server && npm install --prefix client && npm run build --prefix client"
+  publish = "client/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "server/functions"
+  node_bundler = "esbuild"
+
+# API calls and product photos go to the server function
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "/.netlify/functions/api/uploads/:splat"
+  status = 200
+  force = true
+
+# Every other page is handled by the React app
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,572 @@
+{
+  "announcement": "Marques de seconde main triées sur le volet",
+  "nav": {
+    "men": "Homme",
+    "women": "Femme",
+    "about": "À propos",
+    "account": "Compte",
+    "login": "Connexion",
+    "cart": "Panier",
+    "menu": "Menu",
+    "close": "Fermer",
+    "language": "Langue",
+    "shopAll": "Tout voir",
+    "newIn": "Nouveautés",
+    "dashboard": "Tableau de bord",
+    "myOrders": "Mes commandes",
+    "boxes": "Box tenues",
+    "fidelity": "Carte fidélité",
+    "business": "Pro"
+  },
+  "auth": {
+    "loginTitle": "Connexion",
+    "registerTitle": "Créer un compte",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "submitLogin": "Se connecter",
+    "submitRegister": "Créer mon compte",
+    "noAccount": "Nouveau client ?",
+    "haveAccount": "Déjà un compte ?",
+    "toRegister": "Créer un compte",
+    "toLogin": "Se connecter",
+    "welcome": "Bonjour, {{name}}",
+    "logout": "Se déconnecter",
+    "loading": "Veuillez patienter…",
+    "accountType": "Type de compte",
+    "types": {
+      "personal": "Particulier",
+      "personalHint": "Achetez pour vous et cumulez des points fidélité",
+      "business": "Entreprise",
+      "businessHint": "Pour les sociétés qui achètent en gros"
+    },
+    "companyName": "Nom de la société",
+    "taxId": "Matricule fiscal",
+    "companyPhone": "Téléphone de la société",
+    "businessReview": "Nous vérifions chaque compte entreprise. Vous pourrez acheter en gros dès que nous l'aurons validé, et nous vous préviendrons ici sur le site.",
+    "reasons": {
+      "order": "Connectez-vous ou créez un compte pour passer votre commande. Cela prend une minute, et vous cumulerez des points fidélité.",
+      "protected": "Veuillez vous connecter pour voir cette page."
+    }
+  },
+  "home": {
+    "eyebrow": "Friperie · Tunisie",
+    "title": "Seconde main.\nChoisie avec soin.",
+    "alt": "Une femme en haut rose et robe noire à franges et un homme en costume sombre, tous deux à lunettes, sur fond rouge",
+    "cta": "Acheter"
+  },
+  "pages": {
+    "men": "Homme",
+    "women": "Femme",
+    "about": "À propos",
+    "aboutText": "LS Store est pensé autour de pièces intemporelles, de matières honnêtes et d'un savoir-faire soigné.",
+    "accountText": "Connecté en tant que {{email}}",
+    "accountBusiness": "Compte entreprise de {{company}}",
+    "accountPoints_one": "Vous avez {{count}} point fidélité.",
+    "accountPoints_other": "Vous avez {{count}} points fidélité."
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Les belles marques méritent une seconde vie.",
+    "lead": "LS Store est une friperie tunisienne. Nous dénichons des pièces de qualité de marques que nous aimons, nous vérifions chaque article à la main et nous les proposons à des prix justes.",
+    "storyTitle": "Notre histoire",
+    "story": [
+      "Tout a commencé avec un simple portant et une idée : les beaux vêtements ne devraient pas finir oubliés au fond d’une armoire. Nous avons commencé par trier des balles et parcourir les marchés de seconde main en Tunisie, en ne gardant que les pièces que nous serions fiers de porter nous-mêmes.",
+      "Aujourd’hui, LS Store fonctionne toujours de la même façon. Chaque article est lavé, vérifié et photographié par nos soins avant d’être mis en ligne, et chaque commande est confirmée par téléphone pour que vous sachiez exactement ce que vous recevez."
+    ],
+    "rackAlt": "Dessin d’un portant rond rempli de vestes et de chemises",
+    "pillars": [
+      {
+        "title": "Sélection des marques",
+        "text": "Nous ne retenons que des marques reconnues pour leur style et leur durabilité : des pièces qui valent vraiment le coup, pas de la seconde main au hasard."
+      },
+      {
+        "title": "Contrôle qualité",
+        "text": "Chaque pièce est inspectée une par une : tissu, coutures, fermetures et taches. Si elle n’est pas en très bon état, elle n’entre pas en boutique."
+      },
+      {
+        "title": "Prix justes",
+        "text": "Des grandes marques à prix de friperie. Acheter en seconde main, c’est bon pour votre budget et pour la planète."
+      }
+    ],
+    "closing": "Fait en Tunisie, pour ceux qui aiment les beaux vêtements sans payer le prix fort.",
+    "cta": "Découvrir la boutique",
+    "alt": "Une enseigne Carhartt vintage dans une boutique, entre un portant de chemises et des étagères de pulls pliés"
+  },
+  "dashboard": {
+    "eyebrow": "Admin",
+    "title": "Tableau de bord",
+    "customers": "Clients",
+    "newThisWeek": "Nouveaux cette semaine",
+    "products": "Produits",
+    "orders": "Commandes",
+    "recentUsers": "Comptes récents",
+    "noUsers": "Aucun compte pour le moment.",
+    "name": "Nom",
+    "role": "Rôle",
+    "joined": "Inscription",
+    "roles": {
+      "admin": "Admin",
+      "customer": "Client",
+      "business": "Entreprise"
+    },
+    "nav": {
+      "overview": "Aperçu",
+      "men": "Homme",
+      "women": "Femme",
+      "orders": "Commandes",
+      "sales": "Revenus & ventes",
+      "boxes": "Box tenues"
+    },
+    "addProduct": "Ajouter un produit",
+    "soon": "Bientôt disponible",
+    "noProducts": "Aucun produit pour le moment",
+    "productsHint": "Les produits ajoutés à cette section apparaîtront ici.",
+    "noOrders": "Aucune commande pour le moment",
+    "ordersHint": "Les commandes des clients apparaîtront ici dès l’ouverture de la boutique.",
+    "newOrders": "Nouvelles commandes",
+    "boxes": "Box en vente",
+    "pendingBusinesses": "Entreprises à valider",
+    "businessAccounts": "Comptes entreprise",
+    "contact": "Contact",
+    "approve": "Valider",
+    "reject": "Refuser"
+  },
+  "products": {
+    "photo": "Photo",
+    "photos": "Photos",
+    "name": "Nom",
+    "brand": "Marque",
+    "size": "Taille",
+    "category": "Rayon",
+    "type": "Type",
+    "condition": "État",
+    "price": "Prix",
+    "priceLabel": "Prix (DT)",
+    "originalPrice": "Prix neuf en boutique (DT, facultatif)",
+    "status": "Statut",
+    "description": "Description",
+    "actions": "Actions",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "create": "Ajouter le produit",
+    "addTitle": "Nouveau produit",
+    "editTitle": "Modifier le produit",
+    "cover": "Couverture",
+    "addPhotos": "Ajouter des photos",
+    "removePhoto": "Retirer la photo",
+    "photosHint": "Jusqu’à 8 photos de haute qualité (JPG, PNG, WEBP, 15 Mo max chacune). La première photo sert de couverture. Glisser-déposer possible.",
+    "namePlaceholder": "ex. Veste en jean vintage",
+    "descriptionPlaceholder": "Coupe, matière, mesures, petits défauts éventuels…",
+    "confirmDelete": "Supprimer « {{name}} » ? Cette action est définitive.",
+    "errors": {
+      "noPhoto": "Ajoutez au moins une photo.",
+      "tooBig": "Chaque photo doit faire moins de 15 Mo.",
+      "uploadTooBig": "Ces photos sont trop lourdes pour être envoyées ensemble. Enregistrez avec moins de photos, puis ajoutez les autres en modifiant le produit.",
+      "tooMany": "{{max}} photos maximum.",
+      "noType": "Choisissez d’abord le type d’article (baskets, T-shirt, mocassins…)."
+    },
+    "filter": {
+      "all": "Tous",
+      "available": "Disponibles",
+      "sold": "Vendus",
+      "hidden": "Masqués"
+    },
+    "statuses": {
+      "available": "Disponible",
+      "sold": "Vendu",
+      "hidden": "Masqué"
+    },
+    "conditions": {
+      "new_with_tags": "Neuf avec étiquette",
+      "excellent": "Excellent",
+      "very_good": "Très bon",
+      "good": "Bon"
+    },
+    "types": {
+      "sneakers": "Baskets",
+      "loafers": "Mocassins",
+      "boots": "Bottes",
+      "dress_shoes": "Chaussures de ville",
+      "sandals": "Sandales",
+      "heels": "Talons",
+      "flats": "Ballerines",
+      "tshirts": "T-shirts",
+      "shirts": "Chemises",
+      "polos": "Polos",
+      "tops": "Tops",
+      "knitwear": "Mailles",
+      "sweatshirts": "Sweats & hoodies",
+      "jeans": "Jeans",
+      "trousers": "Pantalons",
+      "shorts": "Shorts",
+      "dresses": "Robes",
+      "skirts": "Jupes",
+      "jackets": "Vestes",
+      "coats": "Manteaux",
+      "bags": "Sacs",
+      "other": "Autre"
+    },
+    "groups": {
+      "shoes": "Chaussures",
+      "tops": "Hauts",
+      "bottoms": "Bas",
+      "outerwear": "Vestes & manteaux",
+      "dresses_skirts": "Robes & jupes",
+      "more": "Plus"
+    },
+    "step1": "Que voulez-vous ajouter ?",
+    "step2": "Détails : {{type}}",
+    "pickTypeFirst": "Choisissez un type ci-dessus pour remplir les détails",
+    "allTypes": "Tous les types"
+  },
+  "shop": {
+    "all": "Tout",
+    "count_one": "{{count}} pièce",
+    "count_other": "{{count}} pièces",
+    "empty": "De nouvelles pièces arrivent bientôt. Revenez vite.",
+    "uniqueNote": "Pièce unique : chaque article n’existe qu’en un seul exemplaire.",
+    "notFound": "Cette pièce n’est plus disponible.",
+    "backHome": "Retour à la boutique",
+    "retry": "Réessayer"
+  },
+  "order": {
+    "cta": "Commander",
+    "title": "Commander cette pièce",
+    "fullName": "Nom complet",
+    "address": "Adresse",
+    "phone": "Numéro de téléphone",
+    "addressPlaceholder": "Rue, numéro, ville, code postal",
+    "submit": "Commander",
+    "note": "Paiement à la livraison. Nous vous appellerons pour confirmer votre commande.",
+    "thanksTitle": "Merci !",
+    "thanksText": "Merci {{name}}, votre commande a bien été reçue. Nous vous appellerons rapidement pour confirmer la livraison.",
+    "continue": "Continuer mes achats",
+    "errors": {
+      "fullName": "Veuillez saisir votre nom complet.",
+      "address": "Veuillez saisir votre adresse complète.",
+      "phone": "Veuillez saisir un numéro valide (ex. 20 123 456).",
+      "sold": "Désolé, cette pièce n’est plus disponible.",
+      "tooMany": "Trop de tentatives. Patientez quelques minutes.",
+      "generic": "Une erreur est survenue. Veuillez réessayer.",
+      "unavailable": "Certaines pièces ont été vendues entre-temps. Nous les avons retirées de votre liste.",
+      "points": "Ces points ne peuvent plus être utilisés sur cette commande. Veuillez choisir à nouveau."
+    },
+    "loginNote": "Vous devez être connecté pour commander.",
+    "usePoints": "Utiliser mes points fidélité (solde : {{points}})",
+    "noPoints": "Ne pas utiliser de points",
+    "pointsOption": "{{points}} points : {{value}} de réduction",
+    "subtotal": "Sous-total",
+    "pointsDiscount": "Points fidélité",
+    "total": "Total",
+    "pointsToEarn_one": "★ Vous recevrez {{count}} point fidélité sur votre carte dès que nous aurons confirmé votre commande.",
+    "pointsToEarn_other": "★ Vous recevrez {{count}} points fidélité sur votre carte dès que nous aurons confirmé votre commande."
+  },
+  "orders": {
+    "statuses": {
+      "new": "Nouvelle",
+      "confirmed": "Confirmée",
+      "shipped": "En livraison",
+      "delivered": "Livrée",
+      "cancelled": "Annulée"
+    },
+    "changeStatus": "Statut",
+    "noneInFilter": "Aucune commande avec ce statut.",
+    "newCount_one": "{{count}} nouvelle commande",
+    "newCount_other": "{{count}} nouvelles commandes",
+    "markSold": "Vendu",
+    "soldInShop": "Marqué comme vendu dans la boutique",
+    "putBack": "Remettre en vente",
+    "confirmUnsell": "Remettre cette pièce en vente dans la boutique ?",
+    "productDeleted": "Ce produit a été supprimé de la boutique",
+    "pointsUsed": "Points utilisés ({{count}})",
+    "refunded": "rendus",
+    "pointsGiven": "Points fidélité offerts"
+  },
+  "sales": {
+    "subtitle": "Chaque pièce marquée comme vendue dans Commandes est ajoutée ici.",
+    "totalRevenue": "Revenu total",
+    "totalSales": "Pièces vendues",
+    "monthRevenue": "Revenu · {{month}}",
+    "monthSales": "Vendues · {{month}}",
+    "history": "Historique des ventes",
+    "date": "Vendu le",
+    "customer": "Client",
+    "total": "Revenu total",
+    "empty": "Aucune vente pour le moment",
+    "emptyHint": "Quand vous cliquez sur « Vendu » dans une commande, la vente et son prix apparaissent ici."
+  },
+  "myOrders": {
+    "title": "Mes commandes",
+    "count_one": "{{count}} commande",
+    "count_other": "{{count}} commandes",
+    "empty": "Aucune commande pour le moment",
+    "emptyHint": "Quand vous commandez une pièce en étant connecté, vous la retrouverez ici.",
+    "orderedOn": "Commandé le {{date}}",
+    "progress": "Suivi de la commande",
+    "callNote": "Nous vous appellerons dès que possible pour confirmer votre commande.",
+    "deliverTo": "Livraison à",
+    "statuses": {
+      "new": "Reçue",
+      "confirmed": "Confirmée",
+      "shipped": "En livraison",
+      "delivered": "Livrée",
+      "cancelled": "Annulée"
+    },
+    "kinds": {
+      "piece": "Pièce",
+      "box": "Box tenue",
+      "bulk": "Commande en gros"
+    },
+    "more_one": "+ {{count}} autre pièce",
+    "more_other": "+ {{count}} autres pièces",
+    "saved": "{{amount}} économisés",
+    "pointsUsed_one": "{{count}} point utilisé",
+    "pointsUsed_other": "{{count}} points utilisés",
+    "pointsEarned_one": "{{count}} point fidélité gagné",
+    "pointsEarned_other": "{{count}} points fidélité gagnés",
+    "onTheWay": "Votre livreur est en route.",
+    "expected": "Livraison prévue d'ici {{date}}"
+  },
+  "boxes": {
+    "eyebrow": "Stylée par nous",
+    "title": "Box tenues",
+    "lead": "Une tenue complète composée par notre équipe, du haut jusqu'aux chaussures. Indiquez vos tailles et découvrez les box qui vous vont. Une box coûte toujours moins cher que les pièces achetées une par une.",
+    "clothingSize": "Taille de vêtements",
+    "shoeSize": "Pointure",
+    "choose": "Choisir…",
+    "find": "Trouver mes box",
+    "resultsFor": "{{section}} · taille {{size}} · pointure {{shoeSize}}",
+    "latest": "Dernières box",
+    "noneForSize": "Aucune box dans vos tailles pour le moment. Nous en ajoutons chaque semaine, revenez bientôt.",
+    "none": "Pas encore de box. De nouvelles arrivent bientôt.",
+    "pieces_one": "{{count}} pièce",
+    "pieces_other": "{{count}} pièces",
+    "shoes": "pointure",
+    "sizes": "Tailles",
+    "notFound": "Cette box n'est plus disponible.",
+    "backToBoxes": "Voir toutes les box",
+    "contains": "Contenu",
+    "separately": "Prix des pièces séparées",
+    "boxPrice": "Prix de la box",
+    "youSave": "Vous économisez",
+    "orderBox": "Commander la box",
+    "orderTitle": "Commander la box « {{name}} »",
+    "boxDiscount": "Réduction box",
+    "pieceInBox": "Cette pièce fait partie de la box « {{name}} ». Elle est vendue avec la tenue complète, à prix réduit.",
+    "pieceAlsoInBox": "Cette pièce est aussi disponible dans la box « {{name}} », à prix réduit.",
+    "pieceInSoldBox": "Cette pièce a été vendue dans la box « {{name}} ».",
+    "seeBox": "Voir la box",
+    "inBoxTag": "Dans la box : {{name}}",
+    "admin": {
+      "subtitle": "Des tenues complètes composées de pièces de la boutique. Les pièces d'une box ne sont vendues qu'avec elle.",
+      "add": "Nouvelle box",
+      "create": "Créer la box",
+      "addTitle": "Nouvelle box tenue",
+      "editTitle": "Modifier la box",
+      "empty": "Pas encore de box",
+      "emptyHint": "Choisissez 2 à 8 pièces de la même section, les tailles et un prix inférieur à celui des pièces séparées.",
+      "confirmDelete": "Supprimer la box « {{name}} » ? Ses pièces seront remises en vente une par une.",
+      "namePlaceholder": "ex. Look denim du week-end",
+      "pickPieces": "Pièces de la box",
+      "noPieces": "Aucune pièce disponible dans cette section. Ajoutez d'abord des produits.",
+      "price": "Prix de la box (DT)",
+      "customerSaves": "Le client économise {{amount}}",
+      "descriptionPlaceholder": "Pourquoi ces pièces vont bien ensemble…",
+      "errors": {
+        "pieces": "Choisissez entre 2 et 8 pièces.",
+        "sizes": "Choisissez la taille de vêtements et la pointure.",
+        "price": "Le prix de la box doit être inférieur à {{value}}."
+      }
+    }
+  },
+  "fidelity": {
+    "eyebrow": "LS Store",
+    "title": "Carte fidélité",
+    "points": "points",
+    "worth": "Vos points valent {{value}} de réduction sur vos prochaines commandes.",
+    "toNext_one": "Encore {{count}} point pour atteindre le niveau {{tier}}.",
+    "toNext_other": "Encore {{count}} points pour atteindre le niveau {{tier}}.",
+    "topTier": "Vous avez atteint notre plus haut niveau. Merci pour votre fidélité !",
+    "howTitle": "Comment ça marche",
+    "how1": "Gagnez {{count}} point pour chaque dinar dépensé.",
+    "how2": "Les points sont ajoutés à votre carte dès que nous confirmons votre achat, avec un message de remerciement.",
+    "how3": "Chaque tranche de {{points}} points = {{value}} de réduction. Choisissez combien en utiliser au moment de commander.",
+    "shop": "Découvrir nos box tenues",
+    "history": "Historique des points",
+    "noHistory": "Vos premiers points apparaîtront ici après votre premier achat.",
+    "tiers": {
+      "classic": "Classique",
+      "silver": "Argent",
+      "gold": "Or"
+    },
+    "reasons": {
+      "earned": "Points gagnés sur un achat",
+      "redeemed": "Points utilisés sur une commande",
+      "refunded": "Points rendus (commande annulée)",
+      "reversed": "Points retirés (vente annulée)"
+    }
+  },
+  "messages": {
+    "title": "Messages",
+    "thanks": {
+      "title": "Merci pour votre achat !",
+      "text": "Merci d'avoir choisi LS Store. Votre achat de {{total}} vous a rapporté {{points}} points fidélité. Votre carte compte maintenant {{balance}} points.",
+      "alert": "Vous avez gagné {{points}} points fidélité."
+    },
+    "business_approved": {
+      "title": "Compte entreprise validé",
+      "text": "Bienvenue ! Le compte de {{company}} est validé. Vous pouvez maintenant passer des commandes en gros avec réduction.",
+      "alert": "Vous pouvez maintenant commander en gros."
+    },
+    "business_rejected": {
+      "title": "Compte entreprise non validé",
+      "text": "Nous n'avons pas pu valider le compte entreprise de {{company}}. Contactez-nous pour plus d'informations. Vous pouvez toujours acheter normalement.",
+      "alert": "Contactez-nous pour plus d'informations."
+    },
+    "unread_one": "{{count}} nouveau message",
+    "unread_other": "{{count}} nouveaux messages",
+    "out_for_delivery": {
+      "title": "Votre commande est en route",
+      "text": "Votre commande a quitté notre boutique. Suivez votre livreur en direct sur la carte.",
+      "alert": "Suivez votre livreur en direct sur LS Store."
+    },
+    "arriving": {
+      "title": "Votre livreur arrive",
+      "text": "Votre livreur est presque à votre porte. Gardez votre téléphone près de vous, il pourrait vous appeler.",
+      "alert": "Votre livreur est presque à votre porte."
+    },
+    "delivered": {
+      "title": "Commande livrée",
+      "text": "Votre commande a été livrée. Nous espérons que vos pièces vous plairont !",
+      "alert": "Votre commande a été livrée."
+    },
+    "showAll": "Voir tous les messages ({{count}})"
+  },
+  "business": {
+    "title": "Commande en gros",
+    "status": {
+      "pending": {
+        "title": "En attente de validation",
+        "text": "Merci d'avoir inscrit votre société. Nous vérifions vos informations et validerons votre compte rapidement. Vous recevrez un message ici."
+      },
+      "approved": {
+        "title": "Validé",
+        "text": ""
+      },
+      "rejected": {
+        "title": "Non validé",
+        "text": "Votre compte entreprise n'a pas été validé. Contactez-nous pour plus d'informations. Vous pouvez toujours commander des pièces une par une."
+      }
+    },
+    "empty": "Votre commande en gros est vide",
+    "emptyHint": "Ouvrez une pièce de la boutique et cliquez sur « Ajouter à la commande en gros ». Minimum {{min}} pièces.",
+    "remove": "Retirer",
+    "summary": "Récapitulatif",
+    "piecesCount_one": "{{count}} pièce",
+    "piecesCount_other": "{{count}} pièces",
+    "discount": "Remise en gros ({{rate}})",
+    "bulkDiscount": "Remise en gros",
+    "nextTier_one": "Ajoutez encore {{count}} pièce pour obtenir {{rate}} de remise.",
+    "nextTier_other": "Ajoutez encore {{count}} pièces pour obtenir {{rate}} de remise.",
+    "order": "Passer la commande en gros",
+    "orderTitle": "Confirmez votre commande en gros",
+    "tiersTitle": "Remises en gros",
+    "tierPieces": "À partir de {{count}} pièces",
+    "someSold": "Certaines pièces ont été vendues entre-temps et ont été retirées de votre liste. Vérifiez-la et commandez à nouveau.",
+    "addToBulk": "Ajouter à la commande en gros",
+    "removeFromBulk": "Retirer de la commande en gros",
+    "inBulk": "En commande pro"
+  },
+  "unbox": {
+    "open": "Ouvrir la box « {{name}} »",
+    "close": "Fermer la box « {{name}} »",
+    "hint": "Cliquez sur la box pour l'ouvrir et découvrir la tenue à l'intérieur.",
+    "openedHint_one": "{{count}} pièce à l'intérieur. Cliquez sur une pièce pour voir ses détails.",
+    "openedHint_other": "{{count}} pièces à l'intérieur. Cliquez sur une pièce pour voir ses détails.",
+    "closeBox": "Refermer la box",
+    "seeInside": "Ouvrir la box",
+    "pieceOf": "Pièce {{n}} sur {{total}}",
+    "prev": "Précédente",
+    "next": "Suivante",
+    "fullPage": "Page de la pièce"
+  },
+  "tracking": {
+    "title": "Suivi de commande",
+    "notFound": "Nous n'avons pas trouvé cette commande.",
+    "open": "Suivre ma commande",
+    "followLive": "Suivre mon livreur en direct",
+    "stages": {
+      "new": "Commande reçue",
+      "confirmed": "Confirmée",
+      "shipped": "En livraison",
+      "delivered": "Livrée"
+    },
+    "cancelled": "Cette commande a été annulée.",
+    "arrivingTitle": "Votre livreur arrive !",
+    "arrivingText": "{{name}} est presque à votre porte. Gardez votre téléphone près de vous.",
+    "yourDriver": "Votre livreur",
+    "call": "Appeler",
+    "estimated": "Livraison estimée",
+    "liveEta": "Arrivée dans environ",
+    "minutes_one": "{{count}} minute",
+    "minutes_other": "{{count}} minutes",
+    "distance": "à {{km}} km",
+    "hours": "Entre {{from}} et {{to}}",
+    "driver": "Votre livreur",
+    "alertsTitle": "Alertes de livraison",
+    "alertsOn": "Alertes activées. Nous vous préviendrons quand votre livreur part et quand il arrive.",
+    "alertsText": "Recevez une notification sur cet appareil quand votre livreur part et quand il arrive.",
+    "alertsButton": "Activer les alertes",
+    "pinSet": "Votre point de livraison est sur la carte. Touchez la carte pour le déplacer.",
+    "pinHelp": "Aidez votre livreur à vous trouver : touchez la carte pour placer votre point de livraison, ou utilisez votre position actuelle.",
+    "useLocation": "Utiliser ma position actuelle",
+    "pin": {
+      "saved": "Point de livraison enregistré.",
+      "error": "Impossible d'enregistrer le point de livraison. Réessayez.",
+      "noGps": "Impossible d'obtenir votre position. Touchez plutôt la carte."
+    },
+    "waitingGps": "Votre livreur est parti. Sa position apparaîtra sur la carte dans un instant.",
+    "mapLater": "Vous pourrez suivre votre livreur ici dès que votre commande sera en livraison.",
+    "you": "Vous",
+    "updated": "Position mise à jour à {{time}}"
+  },
+  "driver": {
+    "unknown": "Ce lien de livraison n'est pas valide.",
+    "eyebrow": "Livraison · {{name}}",
+    "callCustomer": "Appeler",
+    "navigate": "Itinéraire",
+    "you": "Vous",
+    "collect_one": "À encaisser à la livraison : {{amount}} ({{count}} pièce)",
+    "collect_other": "À encaisser à la livraison : {{amount}} ({{count}} pièces)",
+    "noPin": "Le client n'a pas encore placé de point sur la carte. Utilisez l'adresse ou appelez-le.",
+    "finished": {
+      "delivered": "Livrée. Merci !",
+      "cancelled": "Cette commande a été annulée."
+    },
+    "start": "Démarrer la livraison",
+    "share": "Partager ma position",
+    "sharing": "Votre position est partagée avec le client. Gardez cette page ouverte.",
+    "arriving": "J'arrive",
+    "customerAlerted": "Client prévenu",
+    "delivered": "Livrée",
+    "confirmDelivered": "Confirmer que la commande a été remise au client ?",
+    "noGps": "Votre position n'est pas disponible. Vérifiez que la localisation est activée.",
+    "gpsDenied": "L'accès à la position a été refusé. Autorisez-le dans les réglages du navigateur pour partager votre position."
+  },
+  "delivery": {
+    "assign": "Assigner un livreur",
+    "driverName": "Nom du livreur",
+    "driverPhone": "Téléphone du livreur",
+    "windowFrom": "Livraison à partir de (facultatif)",
+    "windowTo": "Livraison jusqu'à (facultatif)",
+    "save": "Enregistrer",
+    "copyLink": "Copier le lien livreur",
+    "copied": "Copié !",
+    "sendWhatsapp": "Envoyer sur WhatsApp",
+    "whatsapp": "Bonjour ! Nouvelle livraison LS Store pour {{name}}. Ouvrez ce lien au départ pour partager votre position avec le client : {{link}}"
+  }
+}

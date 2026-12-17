@@ -1,0 +1,62 @@
+/* Order tracking (customer) and livreur pages */
+.track { padding: 130px clamp(16px, 4vw, 56px) 96px; min-height: 80vh; max-width: 1240px; }
+.track__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin: 16px 0 36px; }
+.track__head .boxes__title { margin: 0; }
+.track__order { display: flex; gap: 14px; align-items: center; padding: 10px 16px 10px 10px; background: var(--sand); }
+.track__order img { width: 52px; height: 64px; object-fit: cover; }
+.track__order div { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.track__order span { opacity: .65; font-size: 13px; }
+
+.track__steps { list-style: none; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); counter-reset: step; }
+.track__step { position: relative; display: flex; flex-direction: column; gap: 6px; padding-top: 4px; }
+.track__step::before { content: ''; position: absolute; top: 19px; inset-inline-start: 38px; inset-inline-end: 0; height: 2px; background: var(--line-strong); }
+.track__step:last-child::before { display: none; }
+.track__step.is-done::before { background: var(--ink); }
+.track__dot { position: relative; z-index: 1; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; border: 1px solid var(--line-strong); background: var(--paper); }
+.track__step.is-done .track__dot { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.track__step.is-current .track__dot { border: 2px solid var(--ink); font-weight: 600; box-shadow: 0 0 0 5px rgba(26, 25, 23, .08); }
+.track__label { font-size: 13px; font-weight: 500; }
+.track__step.is-todo .track__label { opacity: .5; }
+.track__step time { font-size: 12px; opacity: .55; }
+.track__steps.is-cancelled { opacity: .45; }
+
+.track__arriving { display: flex; align-items: center; gap: 18px; padding: 18px 22px; margin-bottom: 28px; background: var(--ink); color: var(--paper); animation: fadeUp .5s cubic-bezier(.2, .7, .2, 1); }
+.track__arriving div { flex: 1; }
+.track__arriving strong { font-size: 16px; font-weight: 500; }
+.track__arriving p { margin: 4px 0 0; font-size: 14px; opacity: .8; }
+.track__arriving-dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #e0553a; box-shadow: 0 0 0 0 rgba(224, 85, 58, .6); animation: livePulse 1.6s infinite; display: inline-block; }
+@keyframes livePulse { 70% { box-shadow: 0 0 0 12px rgba(224, 85, 58, 0); } 100% { box-shadow: 0 0 0 0 rgba(224, 85, 58, 0); } }
+
+.track__grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 28px; align-items: start; }
+.track__side { display: flex; flex-direction: column; gap: 12px; }
+.track__card { padding: 18px 20px; border: 1px solid var(--line-strong); display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.track__card .btn { padding: 12px 18px; }
+.track__eyebrow { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .55; }
+:lang(ar) .track__eyebrow { letter-spacing: 0; font-size: 13px; }
+.track__big { font-family: var(--serif); font-size: 26px; line-height: 1.15; margin: 0; }
+:lang(ar) .track__big { font-family: var(--sans); font-size: 20px; font-weight: 500; }
+.track__driver-name { margin: 0; font-size: 17px; font-weight: 500; }
+.track__address { margin: 0; line-height: 1.5; font-size: 14px; }
+.track__map { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 110px; }
+.track__map-note { margin: 0; padding: 10px 14px; background: var(--sand); font-size: 13px; }
+
+/* Livreur page (phone first) */
+.driver { max-width: 720px; }
+.driver__title { font-family: var(--serif); font-weight: 400; font-size: clamp(34px, 8vw, 56px); margin: 0 0 20px; }
+:lang(ar) .driver__title { font-family: var(--sans); font-weight: 500; }
+.driver__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.driver__collect { margin: 0; font-size: 15px; font-weight: 500; }
+.driver__controls { display: flex; flex-direction: column; gap: 12px; margin: 16px 0; }
+.driver__controls > .btn { width: 100%; }
+.driver__live { display: flex; align-items: center; gap: 10px; margin: 0; padding: 14px 16px; background: var(--ink); color: var(--paper); font-size: 14px; }
+.driver .track__card { margin-bottom: 4px; }
+
+@media (max-width: 860px) {
+  .track { padding-top: 104px; }
+  .track__grid { grid-template-columns: 1fr; }
+  .track__map { position: static; order: -1; }
+  .track__steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .track__label { font-size: 11px; }
+  .track__step time { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .track__arriving-dot { animation: none; } }

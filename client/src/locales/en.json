@@ -1,0 +1,572 @@
+{
+  "announcement": "Hand-picked second-hand brands",
+  "nav": {
+    "men": "Men",
+    "women": "Women",
+    "about": "About us",
+    "account": "Account",
+    "login": "Log in",
+    "cart": "Bag",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "shopAll": "Shop all",
+    "newIn": "New in",
+    "dashboard": "Dashboard",
+    "myOrders": "My orders",
+    "boxes": "Outfit boxes",
+    "fidelity": "Fidelity card",
+    "business": "Business"
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "registerTitle": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "submitLogin": "Log in",
+    "submitRegister": "Create account",
+    "noAccount": "New here?",
+    "haveAccount": "Already have an account?",
+    "toRegister": "Create an account",
+    "toLogin": "Log in",
+    "welcome": "Hello, {{name}}",
+    "logout": "Log out",
+    "loading": "Please wait…",
+    "accountType": "Account type",
+    "types": {
+      "personal": "Personal",
+      "personalHint": "Shop for yourself and collect fidelity points",
+      "business": "Business",
+      "businessHint": "For companies buying in bulk"
+    },
+    "companyName": "Company name",
+    "taxId": "Tax ID (matricule fiscal)",
+    "companyPhone": "Company phone",
+    "businessReview": "We review every business account. You can buy in bulk as soon as we approve it, and we will let you know here on the site.",
+    "reasons": {
+      "order": "Log in or create an account to place your order. It only takes a minute, and you will collect fidelity points.",
+      "protected": "Please log in to see this page."
+    }
+  },
+  "home": {
+    "eyebrow": "Thrift store · Tunisia",
+    "title": "Pre‑loved.\nHand‑picked.",
+    "alt": "A woman in a pink top and black fringe dress and a man in a dark suit, both wearing glasses, against a red background",
+    "cta": "Shop now"
+  },
+  "pages": {
+    "men": "Men",
+    "women": "Women",
+    "about": "About us",
+    "aboutText": "LS Store is built around timeless pieces, honest materials and careful craftsmanship.",
+    "accountText": "Signed in as {{email}}",
+    "accountBusiness": "Business account for {{company}}",
+    "accountPoints_one": "You have {{count}} fidelity point.",
+    "accountPoints_other": "You have {{count}} fidelity points."
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Great brands deserve a second life.",
+    "lead": "LS Store is a Tunisian thrift shop. We hunt for quality pieces from brands we love, check every item by hand, and sell them at prices that make sense.",
+    "storyTitle": "Our story",
+    "story": [
+      "It all started with a single clothing rack and a simple idea: good clothes should not end up forgotten in a wardrobe. We began by sorting through bales and second-hand markets across Tunisia, keeping only the pieces we would be proud to wear ourselves.",
+      "Today LS Store is still run the same way. Each item is washed, checked and photographed by us before it goes online, and every order is confirmed by a phone call so you know exactly what you are getting."
+    ],
+    "rackAlt": "Line drawing of a round clothing rack full of jackets and shirts",
+    "pillars": [
+      {
+        "title": "Brand picking",
+        "text": "We only select brands known for their design and durability, so you get labels worth owning, not random second-hand."
+      },
+      {
+        "title": "Quality picking",
+        "text": "Every piece is inspected one by one: fabric, seams, zips and stains. If it is not in great condition, it does not make it to the shop."
+      },
+      {
+        "title": "Fair prices",
+        "text": "Premium brands at thrift prices. Buying second-hand is better for your wallet and for the planet."
+      }
+    ],
+    "closing": "Made in Tunisia, for people who love good clothes without paying full price.",
+    "cta": "Explore the shop",
+    "alt": "A vintage Carhartt sign in a clothing shop, between a rack of shirts and shelves of folded knitwear"
+  },
+  "dashboard": {
+    "eyebrow": "Admin",
+    "title": "Dashboard",
+    "customers": "Customers",
+    "newThisWeek": "New this week",
+    "products": "Products",
+    "orders": "Orders",
+    "recentUsers": "Recent accounts",
+    "noUsers": "No accounts yet.",
+    "name": "Name",
+    "role": "Role",
+    "joined": "Joined",
+    "roles": {
+      "admin": "Admin",
+      "customer": "Customer",
+      "business": "Business"
+    },
+    "nav": {
+      "overview": "Overview",
+      "men": "Men",
+      "women": "Women",
+      "orders": "Orders",
+      "sales": "Revenue & sales",
+      "boxes": "Outfit boxes"
+    },
+    "addProduct": "Add product",
+    "soon": "Coming soon",
+    "noProducts": "No products yet",
+    "productsHint": "Products you add for this section will appear here.",
+    "noOrders": "No orders yet",
+    "ordersHint": "Customer orders will appear here once the shop is open.",
+    "newOrders": "New orders",
+    "boxes": "Boxes on sale",
+    "pendingBusinesses": "Businesses to approve",
+    "businessAccounts": "Business accounts",
+    "contact": "Contact",
+    "approve": "Approve",
+    "reject": "Refuse"
+  },
+  "products": {
+    "photo": "Photo",
+    "photos": "Photos",
+    "name": "Name",
+    "brand": "Brand",
+    "size": "Size",
+    "category": "Section",
+    "type": "Type",
+    "condition": "Condition",
+    "price": "Price",
+    "priceLabel": "Price (DT)",
+    "originalPrice": "Retail price new (DT, optional)",
+    "status": "Status",
+    "description": "Description",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save changes",
+    "create": "Add product",
+    "addTitle": "New product",
+    "editTitle": "Edit product",
+    "cover": "Cover",
+    "addPhotos": "Add photos",
+    "removePhoto": "Remove photo",
+    "photosHint": "Up to 8 high-quality photos (JPG, PNG, WEBP, max 15 MB each). The first photo is the cover. You can drag & drop.",
+    "namePlaceholder": "e.g. Vintage denim jacket",
+    "descriptionPlaceholder": "Fit, material, measurements, any small flaws…",
+    "confirmDelete": "Delete \"{{name}}\"? This cannot be undone.",
+    "errors": {
+      "noPhoto": "Add at least one photo.",
+      "tooBig": "Each photo must be under 15 MB.",
+      "uploadTooBig": "These photos are too large to upload together. Save with fewer photos, then add the rest by editing the product.",
+      "tooMany": "Maximum {{max}} photos.",
+      "noType": "Choose what kind of item it is first (sneakers, T-shirt, loafers…)."
+    },
+    "filter": {
+      "all": "All",
+      "available": "Available",
+      "sold": "Sold",
+      "hidden": "Hidden"
+    },
+    "statuses": {
+      "available": "Available",
+      "sold": "Sold",
+      "hidden": "Hidden"
+    },
+    "conditions": {
+      "new_with_tags": "New with tags",
+      "excellent": "Excellent",
+      "very_good": "Very good",
+      "good": "Good"
+    },
+    "types": {
+      "sneakers": "Sneakers",
+      "loafers": "Loafers",
+      "boots": "Boots",
+      "dress_shoes": "Dress shoes",
+      "sandals": "Sandals",
+      "heels": "Heels",
+      "flats": "Flats",
+      "tshirts": "T-shirts",
+      "shirts": "Shirts",
+      "polos": "Polos",
+      "tops": "Tops",
+      "knitwear": "Knitwear",
+      "sweatshirts": "Sweatshirts & hoodies",
+      "jeans": "Jeans",
+      "trousers": "Trousers",
+      "shorts": "Shorts",
+      "dresses": "Dresses",
+      "skirts": "Skirts",
+      "jackets": "Jackets",
+      "coats": "Coats",
+      "bags": "Bags",
+      "other": "Other"
+    },
+    "groups": {
+      "shoes": "Shoes",
+      "tops": "Tops",
+      "bottoms": "Bottoms",
+      "outerwear": "Outerwear",
+      "dresses_skirts": "Dresses & skirts",
+      "more": "More"
+    },
+    "step1": "What are you adding?",
+    "step2": "Details: {{type}}",
+    "pickTypeFirst": "Choose a type above to fill in the details",
+    "allTypes": "All types"
+  },
+  "shop": {
+    "all": "All",
+    "count_one": "{{count}} piece",
+    "count_other": "{{count}} pieces",
+    "empty": "New pieces are coming soon. Check back shortly.",
+    "uniqueNote": "One of a kind: each piece is available in a single unit.",
+    "notFound": "This piece is no longer available.",
+    "backHome": "Back to the shop",
+    "retry": "Try again"
+  },
+  "order": {
+    "cta": "Order",
+    "title": "Order this piece",
+    "fullName": "Full name",
+    "address": "Address",
+    "phone": "Phone number",
+    "addressPlaceholder": "Street, number, city, postal code",
+    "submit": "Order",
+    "note": "Payment on delivery. We will call you to confirm your order.",
+    "thanksTitle": "Thank you!",
+    "thanksText": "Thank you {{name}}, your order has been received. We will call you shortly to confirm the delivery.",
+    "continue": "Continue shopping",
+    "errors": {
+      "fullName": "Please enter your full name.",
+      "address": "Please enter your full address.",
+      "phone": "Please enter a valid phone number (e.g. 20 123 456).",
+      "sold": "Sorry, this piece is no longer available.",
+      "tooMany": "Too many attempts. Please wait a few minutes.",
+      "generic": "Something went wrong. Please try again.",
+      "unavailable": "Some pieces were sold in the meantime. We have removed them from your list.",
+      "points": "These points can no longer be used on this order. Please choose again."
+    },
+    "loginNote": "You need to be logged in to order.",
+    "usePoints": "Use my fidelity points (balance: {{points}})",
+    "noPoints": "Don't use points",
+    "pointsOption": "{{points}} points: {{value}} off",
+    "subtotal": "Subtotal",
+    "pointsDiscount": "Fidelity points",
+    "total": "Total",
+    "pointsToEarn_one": "★ You will receive {{count}} fidelity point on your card once we confirm your order.",
+    "pointsToEarn_other": "★ You will receive {{count}} fidelity points on your card once we confirm your order."
+  },
+  "orders": {
+    "statuses": {
+      "new": "New",
+      "confirmed": "Confirmed",
+      "shipped": "Out for delivery",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "changeStatus": "Status",
+    "noneInFilter": "No orders with this status.",
+    "newCount_one": "{{count}} new order",
+    "newCount_other": "{{count}} new orders",
+    "markSold": "Sold",
+    "soldInShop": "Marked as sold in the shop",
+    "putBack": "Put back on sale",
+    "confirmUnsell": "Put this piece back on sale in the shop?",
+    "productDeleted": "This product was deleted from the shop",
+    "pointsUsed": "Points used ({{count}})",
+    "refunded": "given back",
+    "pointsGiven": "Fidelity points given"
+  },
+  "sales": {
+    "subtitle": "Every piece you mark as sold in Orders is added here.",
+    "totalRevenue": "Total revenue",
+    "totalSales": "Pieces sold",
+    "monthRevenue": "Revenue · {{month}}",
+    "monthSales": "Sold · {{month}}",
+    "history": "Sales history",
+    "date": "Sold on",
+    "customer": "Customer",
+    "total": "Total revenue",
+    "empty": "No sales yet",
+    "emptyHint": "When you click “Sold” on an order, the sale and its price appear here."
+  },
+  "myOrders": {
+    "title": "My orders",
+    "count_one": "{{count}} order",
+    "count_other": "{{count}} orders",
+    "empty": "No orders yet",
+    "emptyHint": "When you order a piece while logged in, you will find it here.",
+    "orderedOn": "Ordered on {{date}}",
+    "progress": "Order progress",
+    "callNote": "We will call you as soon as possible to confirm your order.",
+    "deliverTo": "Delivery to",
+    "statuses": {
+      "new": "Received",
+      "confirmed": "Confirmed",
+      "shipped": "Out for delivery",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "kinds": {
+      "piece": "Piece",
+      "box": "Outfit box",
+      "bulk": "Bulk order"
+    },
+    "more_one": "+ {{count}} more piece",
+    "more_other": "+ {{count}} more pieces",
+    "saved": "you saved {{amount}}",
+    "pointsUsed_one": "{{count}} point used",
+    "pointsUsed_other": "{{count}} points used",
+    "pointsEarned_one": "{{count}} fidelity point earned",
+    "pointsEarned_other": "{{count}} fidelity points earned",
+    "onTheWay": "Your livreur is on the way.",
+    "expected": "Expected by {{date}}"
+  },
+  "boxes": {
+    "eyebrow": "Styled by us",
+    "title": "Outfit boxes",
+    "lead": "A full outfit put together by our team, from top to shoes. Give us your sizes and see the boxes that fit you. A box always costs less than buying the pieces one by one.",
+    "clothingSize": "Clothing size",
+    "shoeSize": "Shoe size",
+    "choose": "Choose…",
+    "find": "Find my boxes",
+    "resultsFor": "{{section}} · size {{size}} · shoes {{shoeSize}}",
+    "latest": "Latest boxes",
+    "noneForSize": "No box in your sizes right now. We add new ones every week, so check back soon.",
+    "none": "No boxes yet. New ones are coming soon.",
+    "pieces_one": "{{count}} piece",
+    "pieces_other": "{{count}} pieces",
+    "shoes": "shoes",
+    "sizes": "Sizes",
+    "notFound": "This box is no longer available.",
+    "backToBoxes": "See all boxes",
+    "contains": "Contains",
+    "separately": "Bought separately",
+    "boxPrice": "Box price",
+    "youSave": "You save",
+    "orderBox": "Order the box",
+    "orderTitle": "Order the box “{{name}}”",
+    "boxDiscount": "Box discount",
+    "pieceInBox": "This piece is part of the outfit box “{{name}}”. It is sold with the full outfit, for less.",
+    "pieceAlsoInBox": "This piece is also available in the outfit box “{{name}}”, for less.",
+    "pieceInSoldBox": "This piece was sold in the outfit box “{{name}}”.",
+    "seeBox": "See the box",
+    "inBoxTag": "In box: {{name}}",
+    "admin": {
+      "subtitle": "Full outfits made from pieces in the shop. Pieces in a box are only sold with it.",
+      "add": "New box",
+      "create": "Create box",
+      "addTitle": "New outfit box",
+      "editTitle": "Edit box",
+      "empty": "No boxes yet",
+      "emptyHint": "Pick 2 to 8 pieces from the same section, choose the sizes and a price lower than the pieces bought separately.",
+      "confirmDelete": "Delete the box \"{{name}}\"? Its pieces go back on sale one by one.",
+      "namePlaceholder": "e.g. Weekend denim look",
+      "pickPieces": "Pieces in the box",
+      "noPieces": "No pieces available in this section. Add products first.",
+      "price": "Box price (DT)",
+      "customerSaves": "Customer saves {{amount}}",
+      "descriptionPlaceholder": "Why these pieces go well together…",
+      "errors": {
+        "pieces": "Choose between 2 and 8 pieces.",
+        "sizes": "Choose the clothing size and the shoe size.",
+        "price": "The box price must be lower than {{value}}."
+      }
+    }
+  },
+  "fidelity": {
+    "eyebrow": "LS Store",
+    "title": "Fidelity card",
+    "points": "points",
+    "worth": "Your points are worth {{value}} off your next orders.",
+    "toNext_one": "{{count}} more point to reach {{tier}}.",
+    "toNext_other": "{{count}} more points to reach {{tier}}.",
+    "topTier": "You have reached our highest level. Thank you for your loyalty!",
+    "howTitle": "How it works",
+    "how1": "Earn {{count}} point for every dinar you spend.",
+    "how2": "Points are added to your card as soon as we confirm your purchase, with a thank-you message.",
+    "how3": "Every {{points}} points = {{value}} off. Choose how many to use when you order.",
+    "shop": "Discover our outfit boxes",
+    "history": "Points history",
+    "noHistory": "Your first points will appear here after your first purchase.",
+    "tiers": {
+      "classic": "Classic",
+      "silver": "Silver",
+      "gold": "Gold"
+    },
+    "reasons": {
+      "earned": "Points earned on a purchase",
+      "redeemed": "Points used on an order",
+      "refunded": "Points given back (order cancelled)",
+      "reversed": "Points removed (sale cancelled)"
+    }
+  },
+  "messages": {
+    "title": "Messages",
+    "thanks": {
+      "title": "Thank you for your purchase!",
+      "text": "Thank you for shopping at LS Store. Your purchase of {{total}} earned you {{points}} fidelity points. Your card now has {{balance}} points.",
+      "alert": "You earned {{points}} fidelity points."
+    },
+    "business_approved": {
+      "title": "Business account approved",
+      "text": "Welcome! The account of {{company}} is approved. You can now place bulk orders with a discount.",
+      "alert": "You can now place bulk orders."
+    },
+    "business_rejected": {
+      "title": "Business account not approved",
+      "text": "We could not approve the business account of {{company}}. Contact us for more information. You can still shop as usual.",
+      "alert": "Contact us for more information."
+    },
+    "unread_one": "{{count}} new message",
+    "unread_other": "{{count}} new messages",
+    "out_for_delivery": {
+      "title": "Your order is on its way",
+      "text": "Your order has left our shop. Follow your livreur live on the map.",
+      "alert": "Follow your livreur live on LS Store."
+    },
+    "arriving": {
+      "title": "Your livreur is arriving",
+      "text": "Your livreur is almost at your door. Please keep your phone close, they may call you.",
+      "alert": "Your livreur is almost at your door."
+    },
+    "delivered": {
+      "title": "Order delivered",
+      "text": "Your order has been delivered. We hope you love your pieces!",
+      "alert": "Your order has been delivered."
+    },
+    "showAll": "Show all messages ({{count}})"
+  },
+  "business": {
+    "title": "Bulk order",
+    "status": {
+      "pending": {
+        "title": "Waiting for approval",
+        "text": "Thank you for registering your company. We are checking your details and will approve your account shortly. You will get a message here."
+      },
+      "approved": {
+        "title": "Approved",
+        "text": ""
+      },
+      "rejected": {
+        "title": "Not approved",
+        "text": "Your business account was not approved. Contact us for more information. You can still order pieces one by one."
+      }
+    },
+    "empty": "Your bulk order is empty",
+    "emptyHint": "Open any piece in the shop and click “Add to bulk order”. Minimum {{min}} pieces.",
+    "remove": "Remove",
+    "summary": "Summary",
+    "piecesCount_one": "{{count}} piece",
+    "piecesCount_other": "{{count}} pieces",
+    "discount": "Bulk discount ({{rate}})",
+    "bulkDiscount": "Bulk discount",
+    "nextTier_one": "Add {{count}} more piece to get {{rate}} off.",
+    "nextTier_other": "Add {{count}} more pieces to get {{rate}} off.",
+    "order": "Place bulk order",
+    "orderTitle": "Confirm your bulk order",
+    "tiersTitle": "Bulk discounts",
+    "tierPieces": "From {{count}} pieces",
+    "someSold": "Some pieces were sold in the meantime and have been removed from your list. Please check it and order again.",
+    "addToBulk": "Add to bulk order",
+    "removeFromBulk": "Remove from bulk order",
+    "inBulk": "In bulk order"
+  },
+  "unbox": {
+    "open": "Open the box “{{name}}”",
+    "close": "Close the box “{{name}}”",
+    "hint": "Click the box to open it and discover the outfit inside.",
+    "openedHint_one": "{{count}} piece inside. Click a piece to see its details.",
+    "openedHint_other": "{{count}} pieces inside. Click a piece to see its details.",
+    "closeBox": "Close the box",
+    "seeInside": "Open the box",
+    "pieceOf": "Piece {{n}} of {{total}}",
+    "prev": "Previous",
+    "next": "Next",
+    "fullPage": "Full piece page"
+  },
+  "tracking": {
+    "title": "Order tracking",
+    "notFound": "We couldn't find this order.",
+    "open": "Track my order",
+    "followLive": "Follow my livreur live",
+    "stages": {
+      "new": "Order received",
+      "confirmed": "Confirmed",
+      "shipped": "Out for delivery",
+      "delivered": "Delivered"
+    },
+    "cancelled": "This order was cancelled.",
+    "arrivingTitle": "Your livreur is arriving!",
+    "arrivingText": "{{name}} is almost at your door. Please keep your phone close.",
+    "yourDriver": "Your livreur",
+    "call": "Call",
+    "estimated": "Estimated delivery",
+    "liveEta": "Arriving in about",
+    "minutes_one": "{{count}} minute",
+    "minutes_other": "{{count}} minutes",
+    "distance": "{{km}} km away",
+    "hours": "Between {{from}} and {{to}}",
+    "driver": "Your livreur",
+    "alertsTitle": "Delivery alerts",
+    "alertsOn": "Alerts are on. We will notify you when your livreur leaves and when they are arriving.",
+    "alertsText": "Get a notification on this device when your livreur leaves and when they are arriving.",
+    "alertsButton": "Turn on alerts",
+    "pinSet": "Your delivery point is on the map. Tap the map to move it.",
+    "pinHelp": "Help your livreur find you: tap the map to place your delivery point, or use your current location.",
+    "useLocation": "Use my current location",
+    "pin": {
+      "saved": "Delivery point saved.",
+      "error": "Could not save the delivery point. Please try again.",
+      "noGps": "We could not get your location. Tap the map instead."
+    },
+    "waitingGps": "Your livreur has left. Their position will appear on the map in a moment.",
+    "mapLater": "You will be able to follow your livreur here as soon as your order is out for delivery.",
+    "you": "You",
+    "updated": "Position updated at {{time}}"
+  },
+  "driver": {
+    "unknown": "This delivery link is not valid.",
+    "eyebrow": "Delivery · {{name}}",
+    "callCustomer": "Call",
+    "navigate": "Directions",
+    "you": "You",
+    "collect_one": "To collect on delivery: {{amount}} ({{count}} piece)",
+    "collect_other": "To collect on delivery: {{amount}} ({{count}} pieces)",
+    "noPin": "The customer has not placed a pin on the map yet. Use the address, or call them.",
+    "finished": {
+      "delivered": "Delivered. Thank you!",
+      "cancelled": "This order was cancelled."
+    },
+    "start": "Start the delivery",
+    "share": "Share my position",
+    "sharing": "Sharing your position with the customer. Keep this page open.",
+    "arriving": "I'm arriving",
+    "customerAlerted": "Customer alerted",
+    "delivered": "Delivered",
+    "confirmDelivered": "Confirm that the order was handed to the customer?",
+    "noGps": "Your position is not available. Check that location is on.",
+    "gpsDenied": "Location access was refused. Allow it in your browser settings to share your position."
+  },
+  "delivery": {
+    "assign": "Assign a livreur",
+    "driverName": "Livreur name",
+    "driverPhone": "Livreur phone",
+    "windowFrom": "Delivery from (optional)",
+    "windowTo": "Delivery until (optional)",
+    "save": "Save",
+    "copyLink": "Copy livreur link",
+    "copied": "Copied!",
+    "sendWhatsapp": "Send on WhatsApp",
+    "whatsapp": "Hello! New LS Store delivery for {{name}}. Open this link when you leave, to share your position with the customer: {{link}}"
+  }
+}

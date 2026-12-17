@@ -1,0 +1,52 @@
+.myorders { padding: 140px clamp(16px, 5vw, 72px) 96px; min-height: 80vh; max-width: 980px; }
+.myorders__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+.myorders__title { font-family: var(--serif); font-weight: 400; font-size: clamp(44px, 7vw, 88px); line-height: 1; margin: 0; }
+:lang(ar) .myorders__title { font-family: var(--sans); font-weight: 500; }
+.myorders__count, .myorders__muted { font-size: 13px; opacity: .6; margin: 0; }
+.myorders__empty { border: 1px dashed var(--line-strong); padding: clamp(40px, 8vw, 80px) 24px; text-align: center; }
+.myorders__empty-title { font-family: var(--serif); font-size: 30px; margin: 0 0 10px; }
+:lang(ar) .myorders__empty-title { font-family: var(--sans); font-size: 22px; }
+.myorders__ctas { display: flex; gap: 12px; justify-content: center; margin-top: 28px; flex-wrap: wrap; }
+.myorders__list { display: flex; flex-direction: column; gap: 20px; }
+
+.morder { display: grid; grid-template-columns: 140px 1fr; gap: 24px; padding: 20px; border: 1px solid var(--line-strong); }
+.morder.is-cancelled { opacity: .55; }
+.morder__media { display: block; aspect-ratio: 4 / 5; background: var(--sand); overflow: hidden; }
+.morder__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.morder__main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.morder__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+.morder__date { font-size: 12px; opacity: .6; }
+.morder__status { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border: 1px solid var(--line-strong); }
+:lang(ar) .morder__status { letter-spacing: 0; font-size: 13px; }
+.morder__status--cancelled { text-decoration: line-through; }
+.morder__brand { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .6; }
+.morder__name { font-family: var(--serif); font-size: 26px; line-height: 1.15; color: inherit; text-decoration: none; }
+:lang(ar) .morder__name { font-family: var(--sans); font-size: 20px; font-weight: 500; }
+.morder__name:hover { text-decoration: underline; text-underline-offset: 4px; }
+.morder__meta { font-size: 14px; font-variant-numeric: tabular-nums; }
+
+.morder__callnote { display: flex; align-items: center; gap: 10px; margin: 18px 0 6px; padding: 12px 14px; background: var(--sand); font-size: 13px; line-height: 1.5; }
+.morder__callnote svg { flex-shrink: 0; }
+
+.morder__delivery { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; }
+.morder__delivery dt { opacity: .55; }
+.morder__delivery dd { margin: 0; line-height: 1.5; }
+
+@media (max-width: 600px) {
+  .myorders { padding-top: 110px; }
+  .morder { grid-template-columns: 96px 1fr; gap: 14px; padding: 14px; }
+  .morder__name { font-size: 20px; }
+  .morder__delivery { grid-template-columns: 1fr; }
+}
+.morder__more { font-style: normal; font-size: .6em; opacity: .6; }
+.morder__lines { list-style: none; margin: 8px 0; padding: 0; font-size: 13px; }
+.morder__lines li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px dashed var(--line); }
+.morder__lines a { color: inherit; text-decoration: none; }
+.morder__lines a:hover { text-decoration: underline; }
+.morder__points { margin-top: 8px; font-size: 13px; font-weight: 500; }
+.morder__track { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.morder__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: 100%; font-size: 11px; }
+.morder__steps li { padding-top: 8px; border-top: 3px solid var(--line-strong); opacity: .5; }
+.morder__steps li.is-done { border-color: var(--ink); opacity: 1; }
+.morder__eta { margin: 0; font-size: 13px; }
+.morder__trackbtn { padding: 11px 18px; }

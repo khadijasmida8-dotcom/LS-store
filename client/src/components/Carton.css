@@ -1,0 +1,95 @@
+/* Outfit box drawn as a kraft carton (front view). Sizes scale with the carton's width (container units). */
+.carton {
+  --kraft: #d6bd96;
+  --kraft-dark: #c4a679;
+  --kraft-light: #e2ccaa;
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  container-type: inline-size;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--ink);
+  cursor: default;
+}
+button.carton { cursor: pointer; }
+button.carton:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
+
+.carton__shadow { position: absolute; left: 12%; right: 12%; bottom: 2%; height: 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(26, 25, 23, .22), transparent); }
+
+/* Body: the box itself, with its opening at the top */
+.carton__body {
+  position: absolute; left: 10%; right: 10%; top: 34%; bottom: 5%; z-index: 2;
+  border-radius: 2px;
+  background:
+    linear-gradient(90deg, transparent 49.6%, rgba(120, 90, 50, .12) 50%, transparent 50.4%),
+    linear-gradient(175deg, var(--kraft) 0%, var(--kraft-dark) 100%);
+  box-shadow: inset 0 -1.2cqw 2.5cqw rgba(90, 64, 30, .18), 0 .4cqw 1cqw rgba(26, 25, 23, .08);
+  display: flex; align-items: center; justify-content: center;
+}
+.carton__inside {
+  position: absolute; left: 0; right: 0; top: 0; height: 9%;
+  background: linear-gradient(180deg, #6e5534, #9a7b52);
+  opacity: 0; transition: opacity .3s .15s;
+}
+.carton__tape { position: absolute; left: 50%; width: 12%; transform: translateX(-50%); background: rgba(246, 243, 238, .55); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .25); }
+.carton__tape--front { top: 0; height: 16%; transition: opacity .2s; }
+
+.carton__label {
+  position: relative; z-index: 1;
+  width: 54%; padding: 3.2cqw 3cqw; margin-top: 6%;
+  background: var(--paper);
+  box-shadow: 0 .2cqw .6cqw rgba(26, 25, 23, .12);
+  display: flex; flex-direction: column; align-items: center; gap: 1.2cqw; text-align: center;
+}
+.carton__brand { font-size: 2.6cqw; letter-spacing: .3em; font-weight: 600; }
+.carton__brand b { font-weight: 300; }
+.carton__name { font-family: var(--serif); font-size: 4.4cqw; line-height: 1.1; }
+:lang(ar) .carton__name { font-family: var(--sans); font-weight: 500; font-size: 3.8cqw; }
+.carton__meta { font-size: 2.2cqw; letter-spacing: .08em; text-transform: uppercase; opacity: .65; }
+:lang(ar) .carton__meta { letter-spacing: 0; font-size: 2.6cqw; }
+
+/* Lid, sitting on top of the body */
+.carton__lid {
+  position: absolute; left: 7%; right: 7%; top: 26%; height: 12%; z-index: 3;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--kraft-light) 0%, var(--kraft) 100%);
+  box-shadow: 0 .8cqw 1.2cqw -0.6cqw rgba(90, 64, 30, .45);
+  transform-origin: 0% 100%;
+  transition: transform .75s cubic-bezier(.3, 1.3, .4, 1), z-index 0s .25s;
+}
+.carton__lid .carton__tape { top: 0; bottom: 0; }
+
+/* Pieces waiting inside, hidden behind the front of the box */
+.carton__peek { position: absolute; left: 16%; right: 16%; top: 22%; height: 30%; z-index: 1; }
+.carton__peek img {
+  position: absolute; bottom: 0; width: 34%; aspect-ratio: 4 / 5; object-fit: cover;
+  left: calc(var(--i) * 33%);
+  border: .6cqw solid var(--paper);
+  box-shadow: 0 .6cqw 1.6cqw rgba(26, 25, 23, .2);
+  transform: translateY(105%);
+  transition: transform .7s cubic-bezier(.2, 1.3, .4, 1);
+  transition-delay: calc(.35s + var(--i) * .1s);
+}
+
+/* Closed: the lid lifts a little on hover, as an invitation to open */
+button.carton:not(.is-open):hover .carton__lid { transform: translateY(-14%) rotate(-1.5deg); }
+.carton:not(.is-open) .carton__lid { animation: cartonNudge 3.2s 1.2s ease-in-out infinite; }
+.carton--sm .carton__lid { animation: none; }
+.bcard:hover .carton--sm .carton__lid { transform: translateY(-14%) rotate(-1.5deg); }
+@keyframes cartonNudge { 0%, 86%, 100% { transform: none; } 90% { transform: translateY(-10%) rotate(-1deg); } 94% { transform: translateY(-4%); } }
+
+/* Open */
+/* Open: the lid leans against the back of the box, behind the pieces */
+.carton.is-open .carton__lid { z-index: 0; transform: translate(-24%, -95%) rotate(-12deg); }
+.carton.is-open .carton__inside { opacity: 1; }
+.carton.is-open .carton__tape--front { opacity: 0; }
+.carton.is-open .carton__peek img { transform: translateY(-38%) rotate(calc((var(--i) - 1) * 8deg)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .carton__lid, .carton__peek img { transition: none; }
+  .carton:not(.is-open) .carton__lid { animation: none; }
+}

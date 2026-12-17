@@ -1,0 +1,7 @@
+{
+  "watch": ["../shared", "index.js", "app.js", "lib", "routes", "models", "middleware", ".env"],
+  "ignore": ["uploads/**", "node_modules/**"],
+  "ext": "js,json,env",
+  "exec": "node --env-file-if-exists=.env index.js",
+  "delay": 300
+}
